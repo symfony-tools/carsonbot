@@ -19,7 +19,7 @@ class StaticLabelApi extends NullLabelApi
         'Doctrine', 'DoctrineBridge', 'DomCrawler', 'Dotenv', 'Emoji',
         'Enhancement', 'ErrorHandler', 'EventDispatcher', 'ExpressionLanguage',
         'Feature', 'Filesystem', 'Finder', 'Form', 'FrameworkBundle',
-        'HttpClient', 'HttpFoundation', 'HttpKernel', 'Inflector', 'Intl', 'JsonPath', 'JsonStreamer', 'Ldap',
+        'HttpClient', 'HttpFoundation', 'HttpKernel', 'Inflector', 'Intl', 'JsonPath', 'JsonSchema', 'JsonStreamer', 'Ldap',
         'Locale', 'Lock', 'KeyManagement', 'Mailer', 'Messenger', 'Mime', 'MonologBridge', 'Notifier', 'ObjectMapper',
         'OptionsResolver', 'PasswordHasher', 'PhpUnitBridge', 'Process', 'PropertyAccess',
         'PropertyInfo', 'ProxyManagerBridge', 'PsrHttpMessageBridge', 'RemoteEvent', 'Routing',
